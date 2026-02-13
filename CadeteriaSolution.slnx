@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Cadeteria.Console/Cadeteria.Console.csproj" />
+  <Project Path="Cadeteria.Lib/Cadeteria.Lib.csproj" />
+</Solution>
