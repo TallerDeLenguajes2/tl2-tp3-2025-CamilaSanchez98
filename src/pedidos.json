@@ -1,0 +1,62 @@
+[
+  {
+    "Nro": 102,
+    "Obs": "Dejar en portería",
+    "Estado": 0,
+    "Cliente": {
+      "Nombre": "Cliente2",
+      "Telefono": "555-222-222",
+      "Direccion": "Calle B 20",
+      "DatosReferenciaDireccion": "Puerta azul"
+    },
+    "Cadete": null
+  },
+  {
+    "Nro": 103,
+    "Obs": "Entrega normal",
+    "Estado": 0,
+    "Cliente": {
+      "Nombre": "Cliente3",
+      "Telefono": "555-333-333",
+      "Direccion": "Calle C 30",
+      "DatosReferenciaDireccion": "Junto al árbol"
+    },
+    "Cadete": null
+  },
+  {
+    "Nro": 104,
+    "Obs": "Importante",
+    "Estado": 0,
+    "Cliente": {
+      "Nombre": "Cliente4",
+      "Telefono": "555-444-444",
+      "Direccion": "Calle D 40",
+      "DatosReferenciaDireccion": "Al lado del banco"
+    },
+    "Cadete": null
+  },
+  {
+    "Nro": 105,
+    "Obs": "Dejar en recepción",
+    "Estado": 0,
+    "Cliente": {
+      "Nombre": "Cliente5",
+      "Telefono": "555-555-555",
+      "Direccion": "Calle E 50",
+      "DatosReferenciaDireccion": "Puerta principal"
+    },
+    "Cadete": null
+  },
+  {
+    "Nro": 106,
+    "Obs": "Entrega rápida",
+    "Estado": 0,
+    "Cliente": {
+      "Nombre": "Cliente6",
+      "Telefono": "555-666-666",
+      "Direccion": "Calle F 60",
+      "DatosReferenciaDireccion": "Cerca del supermercado"
+    },
+    "Cadete": null
+  }
+]
